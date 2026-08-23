@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitaPrime | Clínica Médica e Centro de Exames</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Barra de Campanhas de Saúde (Ex: Agosto Dourado) -->
+    <div class="campanha-bar">
+        <i class="fa-solid fa-ribbon"></i>
+        <span><b>Agosto Dourado:</b> Mês do Aleitamento Materno. Amamentar é o primeiro passo para uma vida saudável!</span>
+    </div>
+
+    <!-- Cabeçalho / Navbar -->
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-star-of-life"></i>
+            <span>Vita<b>Prime</b></span>
+        </div>
+        <nav class="nav-links">
+            <a href="#inicio">Início</a>
+            <a href="#especialidades">Especialidades</a>
+            <a href="#exames">Exames</a>
+            <a href="#contato">Contato</a>
+            <a href="#agendamento" class="btn-nav">Agendar Consulta</a>
+        </nav>
+    </header>
+
+    <!-- Seção Principal / Banner -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Saúde e Bem-Estar com Excelência Particular</h1>
+            <p>Atendimento médico humanizado, especialistas renomados e centro de exames completo em um só lugar.</p>
+            <a href="#agendamento" class="btn-primary">Marcar Consulta ou Exame</a>
+        </div>
+    </section>
+
+    <!-- Seção de Especialidades -->
+    <section id="especialidades" class="container">
+        <h2>Especialidades Médicas</h2>
+        <p class="section-subtitle">Profissionais altamente qualificados para cuidar da sua saúde</p>
+        <div class="grid-cards">
+            <div class="card">
+                <i class="fa-solid fa-child-reaching"></i>
+                <h3>Pediatria</h3>
+                <p>Cuidado integral e acolhedor para o desenvolvimento e saúde das crianças.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-brain"></i>
+                <h3>Neurologia</h3>
+                <p>Diagnóstico e tratamento de distúrbios do sistema nervoso e enxaquecas.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-heart-pulse"></i>
+                <h3>Cardiologia</h3>
+                <p>Prevenção e acompanhamento completo da saúde do seu coração.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-bone"></i>
+                <h3>Ortopedia</h3>
+                <p>Especialistas em ossos, articulações, músculos e coluna.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-face-smile"></i>
+                <h3>Dermatologia</h3>
+                <p>Saúde, estética e cuidados avançados para pele, cabelos e unhas.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-stethoscope"></i>
+                <h3>Clínica Geral</h3>
+                <p>Atendimento primário, check-ups preventivos e orientações gerais.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Exames -->
+    <section id="exames" class="container bg-light">
+        <h2>Centro de Exames</h2>
+        <p class="section-subtitle">Tecnologia de ponta para diagnósticos precisos e rápidos</p>
+        <div class="grid-cards">
+            <div class="card">
+                <i class="fa-solid fa-flask"></i>
+                <h3>Exames Laboratoriais</h3>
+                <p>Hemograma completo, colesterol, glicemia, exames hormonais e de urina.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-x-ray"></i>
+                <h3>Raio-X e Imagem</h3>
+                <p>Radiografia digital, ultrassonografia geral e ecocardiograma.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-magnet"></i>
+                <h3>Ressonância e Tomografia</h3>
+                <p>Exames de alta complexidade com laudos rápidos e seguros.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Agendamento -->
+    <section id="agendamento" class="container agendamento-section">
+        <div class="form-box">
+            <h2>Faça seu Agendamento Online</h2>
+            <p>Preencha os dados abaixo para marcar sua consulta ou exame.</p>
+            
+            <form id="formAgendamento">
+                <div class="input-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" required placeholder="Ex: Maria Souza">
+                </div>
+
+                <div class="input-group">
+                    <label for="tipoAtendimento">Tipo de Atendimento</label>
+                    <select id="tipoAtendimento" required>
+                        <option value="">Selecione...</option>
+                        <option value="Consulta">Consulta Médica</option>
+                        <option value="Exame">Exame Médico</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="especialidadeOuExame">Especialidade ou Exame</label>
+                    <select id="especialidadeOuExame" required>
+                        <option value="">Selecione o tipo primeiro</option>
+                    </select>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="data">Data Desejada</label>
+                        <input type="date" id="data" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="horario">Horário</label>
+                        <select id="horario" required>
+                            <option value="">Selecione a data</option>
+                            <option value="08:00">08:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="16:00">16:00</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary full-width">Confirmar Agendamento</button>
+            </form>
+        </div>
+
+        <!-- Meus Agendamentos -->
+        <div class="meus-agendamentos">
+            <h3>Meus Agendamentos</h3>
+            <div id="listaAgendamentos" class="lista-vazia">
+                <p>Nenhum agendamento realizado ainda.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Completo com Contato e Endereço -->
+    <footer id="contato" class="footer-completo">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3><i class="fa-solid fa-star-of-life"></i> VitaPrime</h3>
+                <p>Cuidando da sua saúde com excelência, tecnologia e atendimento humanizado todos os dias.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p><i class="fa-solid fa-phone"></i> (42) 3222-8899</p>
+                <p><i class="fa-brands fa-whatsapp"></i> (42) 99988-7766</p>
+                <p><i class="fa-solid fa-envelope"></i> contato@vitaprime.com.br</p>
+            </div>
+            <div class="footer-col">
+                <h4>Endereço</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Vicente Machado, 1000 - Centro</p>
+                <p>Ponta Grossa - PR</p>
+            </div>
+            <div class="footer-col">
+                <h4>Horário de Atendimento</h4>
+                <p><i class="fa-regular fa-clock"></i> Seg a Sex: 07:00 às 19:00</p>
+                <p>Sábados: 08:00 às 13:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 VitaPrime Clínica Médica. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
